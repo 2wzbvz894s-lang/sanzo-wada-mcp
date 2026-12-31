@@ -75,3 +75,7 @@ Page links can be returned in 14 languages: en, es, pt, fr, de, it, nl, pl, tr, 
 ## Credits
 
 Color data: [dictionary-of-colour-combinations](https://github.com/mattdesl/dictionary-of-colour-combinations) by Matt DesLauriers (MIT). This project is not affiliated with Seigensha, the publisher of the modern edition.
+
+## Guides in 14 languages
+
+How-to articles about color for rooms, clothes and design: [guide index](https://2wzbvz894s-lang.github.io/sanzo-wada-mcp/).
