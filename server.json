@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "art.sanzowada/colors",
+  "title": "Sanzo Wada Color Combinations",
+  "description": "348 Sanzo Wada color palettes with HEX, RGB, CMYK, NCS, RAL and paint matches. Free, no key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sanzowada.art/mcp",
+  "icons": [
+    {
+      "src": "https://sanzowada.art/img/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sanzowada.art/mcp"
+    }
+  ]
+}
